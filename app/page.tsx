@@ -6,10 +6,11 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import FAQ from "../components/FAQ";
 import Sponsors from "../components/Sponsors"; 
-import Winners from "../components/Winners";
+// import Winners from "../components/Winners";
 // import ScheduleItem from "../components/ScheduleItem";
 import { Balancer } from "react-wrap-balancer";
 import DottedLine from "../components/DottedLine";
+import { REGISTRATION_URL } from "../utils/registration";
 
 function ArrowIcon() {
   return (
@@ -184,6 +185,9 @@ const FAQList = {
   'What is Viking Hacks?': {
     answer: "Viking Hacks is Irvington High School's very own hackathon, designed to bring together students with a passion for technology and innovation."
   },
+  'When and where is Viking Hacks 2027?': {
+    answer: "Viking Hacks 2027 is on Saturday, March 6th, 2027 at Irvington High School in Fremont, CA."
+  },
   'Who can participate in Viking Hacks?': {
     answer: "The hackathon is open to all high school students who are interested in creating, learning, and exploring the world of technology."
   },
@@ -277,67 +281,66 @@ const supporters: { name: string; logo: string; link: string; }[] = [
   }
 ];
 
-const EdTech = [
-  {
-    name: "Lucida",
-    people: "Aadi Tiwari, Yuveer Sachdev",
-    place: "1st",
-  },
-  {
-    name: "Tailrd",
-    people: "Vihaan Parikh, Vikram Atmuri",
-    place: "2nd",
-  },
-];
-const DigMediaAndCreativity = [
-  {
-    name: "BitMuseum",
-    people: "Anish Yerrakonda, Kishan Paschapur, Yuki Tanaka",
-    place: "1st",
-  },
-  {
-    name: "Flipus",
-    people: "Stanley Ho, Nico Zametto",
-    place: "2nd",
-  },
-];
-const Overkill = [
-  {
-    name: "Memguard",
-    people: "Sahil Ganapa, Avneh Bhatia, Prashast Bhatia, Bingyuan Wen",
-    place: "1st",
-  },
-  {
-    name: "YellowLite",
-    people: "Prayag Nambiar, Vivaan Srivastava",
-    place: "2nd",
-  },
-];
-const LowNoCode = [
-  {
-    name: "Heirloom",
-    people: "Manish Parthasarathi, Karthik Tummala, Sanjay Vellore",
-    place: "1st",
-  },
-  {
-    name: "StudyGrid",
-    people: "Olivia Hung, Amrita Elanchezhian",
-    place: "2nd",
-  },
-];
-const GrandWinner = [
-  {
-    name: "turnittouch",
-    people: "Prasham Yadothare, Eshaan Savanur, Yashmit Sunkara, Riddhish Saravanan, Rohan Devnani",
-    place: "1st",
-  },
-  {
-    name: "Qriptix",
-    people: "Aarush Sharma, Pretham Raghav Balaji, Vivek Chandrapati",
-    place: "2nd",
-  },
-];
-
+// const EdTech = [
+//   {
+//     name: "Lucida",
+//     people: "Aadi Tiwari, Yuveer Sachdev",
+//     place: "1st",
+//   },
+//   {
+//     name: "Tailrd",
+//     people: "Vihaan Parikh, Vikram Atmuri",
+//     place: "2nd",
+//   },
+// ];
+// const DigMediaAndCreativity = [
+//   {
+//     name: "BitMuseum",
+//     people: "Anish Yerrakonda, Kishan Paschapur, Yuki Tanaka",
+//     place: "1st",
+//   },
+//   {
+//     name: "Flipus",
+//     people: "Stanley Ho, Nico Zametto",
+//     place: "2nd",
+//   },
+// ];
+// const Overkill = [
+//   {
+//     name: "Memguard",
+//     people: "Sahil Ganapa, Avneh Bhatia, Prashast Bhatia, Bingyuan Wen",
+//     place: "1st",
+//   },
+//   {
+//     name: "YellowLite",
+//     people: "Prayag Nambiar, Vivaan Srivastava",
+//     place: "2nd",
+//   },
+// ];
+// const LowNoCode = [
+//   {
+//     name: "Heirloom",
+//     people: "Manish Parthasarathi, Karthik Tummala, Sanjay Vellore",
+//     place: "1st",
+//   },
+//   {
+//     name: "StudyGrid",
+//     people: "Olivia Hung, Amrita Elanchezhian",
+//     place: "2nd",
+//   },
+// ];
+// const GrandWinner = [
+//   {
+//     name: "turnittouch",
+//     people: "Prasham Yadothare, Eshaan Savanur, Yashmit Sunkara, Riddhish Saravanan, Rohan Devnani",
+//     place: "1st",
+//   },
+//   {
+//     name: "Qriptix",
+//     people: "Aarush Sharma, Pretham Raghav Balaji, Vivek Chandrapati",
+//     place: "2nd",
+//   },
+// ];
 
 export default function HomePage() {
   return (
@@ -361,10 +364,10 @@ export default function HomePage() {
           <div className="flex flex-col lg:flex-row my-20 justify-between lg:items-center">
             <div className="flex flex-col text-black">
               <h1 className="tracking-[-0.07em] font-medium text-[9vw] sm:text-[8vw] lg:text-[5.5vw] leading-[1.1]">Viking Hacks is here.</h1>
-              <text className="font-mono text-[4vw] sm:text-[2.5vw] lg:text-[1.5vw] uppercase">March 28th - Fremont, CA.</text>
+              <text className="font-mono text-[4vw] sm:text-[2.5vw] lg:text-[1.5vw] uppercase">March 6th, 2027 - Fremont, CA.</text>
             </div>
             <a
-              href="https://airtable.com/embed/appGZCdm9bgeeAuH2/pagZAfSnwtzoHxkuo/form"
+              href={REGISTRATION_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="
@@ -415,7 +418,7 @@ export default function HomePage() {
                     </span>
                   </div>
                 </span>
-                and innovators at Viking Hacks 2026 for a day of learning, creativity, and collaboration as we
+                and innovators at Viking Hacks 2027 for a day of learning, creativity, and collaboration as we
                 <span className="relative inline-block border-[1px] border-primaryColor ml-2 md:ml-0 mr-1 px-2 py-1 leading-[1.2]">
                   build solutions
                   {/* Blue underline decoration */}
@@ -447,11 +450,10 @@ export default function HomePage() {
           </div>
 
           {/* Winners Section */}
-          <section className="text-black py-20 w-full">
+          {/* <section className="text-black py-20 w-full">
             <span className="text-[10vw] md:text-[4vw] font-medium leading-none tracking-tighter">Winners</span>
-            {/* <Winners partners={EdTech} diamond={DigMediaAndCreativity} gold={LowNoCode} supporters={GrandWinner} SFBUAward={Overkill} /> */}
             <Winners grand={GrandWinner} edtech={EdTech} digmedcre={DigMediaAndCreativity} overkill={Overkill} lowno={LowNoCode} />
-          </section>
+          </section> */}
 
           {/* FAQ Section */}
           <div className="flex flex-col md:flex-row my-20 md:mt-10 w-full">
