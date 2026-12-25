@@ -2,8 +2,8 @@ import React from "react";
 
 type Sponsor = {
   name: string;
-  logo: string; // URL to the sponsor's logo
-  link: string; // Sponsor's website link
+  logo?: string; // URL to the sponsor's logo
+  link?: string; // Sponsor's website link
 };
 
 type SponsorsProps = {
@@ -31,7 +31,7 @@ const Sponsors: React.FC<SponsorsProps> = ({ partners, diamond, gold, supporters
       </h3>
       {/* Sponsor Grid */}
       <div className={`grid ${gridCols} gap-8 border-t border-dashed border-blue-300 border-opacity-90`}>
-        {sponsors.map((sponsor) => (
+        {sponsors.map((sponsor) => sponsor.logo ? (
           <a
             key={sponsor.name}
             href={sponsor.link}
@@ -45,6 +45,12 @@ const Sponsors: React.FC<SponsorsProps> = ({ partners, diamond, gold, supporters
               className="w-full max-w-[200px] md:max-w-[270px] aspect-[270/120] object-contain"
             />
           </a>
+        ) : (
+          <div key={sponsor.name} className="flex items-center justify-center py-6">
+            <div className="flex w-full max-w-[200px] md:max-w-[270px] aspect-[270/120] items-center justify-center border border-dashed border-neutral-400 font-mono text-sm uppercase text-neutral-500">
+              {sponsor.name}
+            </div>
+          </div>
         ))}
       </div>
     </div>

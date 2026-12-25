@@ -7,44 +7,63 @@ import Image from 'next/image';
 import { Balancer } from 'react-wrap-balancer';  
 
 const TrackList = {
-  'Overkill': {
-    Description:
-    'Obviously, we live in an imperfect world. For this track, identify a relevant problem in the world, and implement a solution which would be considered complex, or unnecessary convoluted. Alternatively, find and solve a niche problem only relevant to your group’s lives, and show how more people should address your topic. Have fun with this track, and of course, be creative!',
-    Guidelines: [
-    "Projects should address some clearly articulated problem.",
-    "Arguably, the most important criterion for this track is the effectiveness of the solution for the chosen problem.",
-    "Defintely, especially for this track, be creative! Evaluate all aspects of the problem, and identify a specific angle of attack for the solution.",
-    ],
+  'Track 1 (TBA)': {
+    Description: 'Track details coming soon.',
+    Guidelines: ["Guidelines coming soon."],
   },
-  'EdTech': {
-    Description:
-    'Learning is a central part of everyday life, yet many aspects of it remain inefficient, inconsistent, or inaccessible. Identify a gap in how people learn, teach, or manage knowledge, and design a solution that improves the experience at either an individual or organizational level.',
-    Guidelines: [
-    "Projects should focus on fostering education.",
-    "Simplicity, impact, and actual real-world implementation use is key. Solutions that explore impactful approaches within education for an individual or classroom setting will receive higher scores.",
-    "Addressing non-existent education problems or niche educational issues will not score well..",
-    ],
+  'Track 2 (TBA)': {
+    Description: 'Track details coming soon.',
+    Guidelines: ["Guidelines coming soon."],
   },
-  'Digital Media & Creativity': {
-    Description:
-    'In today\'s world, tools are all the hype, especially with the advent of Generative AI. In this track, create tools to enhance experiences for creators in arts, music, design, or digital media. There is lots of room for creativity, for example: design a tool to give artists inspiration or build a platform to showcase art.',
-    Guidelines: [
-    "Projects should focus on improving digital media, specifically art creation.",
-    "Innovation is key. Judges will give higher scores to solutions that build off uncommon approaches, unique APIs, or novel applications rather than repackaging existing tools and strategies.",
-    "Consider user experience and established talent and skills—effective creative tools should be applicable, effective, and easy to use.",
-    ],
+  'Track 3 (TBA)': {
+    Description: 'Track details coming soon.',
+    Guidelines: ["Guidelines coming soon."],
   },
-  'Low/No Code': {
-    Description:
-      'Not every impactful solution requires extensive coding. For this track, create software-based projects using low-code or no-code platforms. Whether automating workflows, building interactive applications, or streamlining a complex process, projects in this track should showcase the power of creative problem-solving using minimal coding.',
-    Guidelines: [
-      "Solutions must be built primarily using low-code or no-code tools such as app builders, workflow automation tools, or API integrations.",
-      "Design mockups in Figma are allowed, but they should represent a clear MVP with a defined user flow.",
-      "You must use a low-code or no-code platform (e.g., Bubble, Webflow, Make, Google AppSheet).",
-      "Projects should be user-friendly and demonstrate the effectiveness of low/no-code development.",
-      "Open to all experience levels!",
-    ],
+  'Track 4 (TBA)': {
+    Description: 'Track details coming soon.',
+    Guidelines: ["Guidelines coming soon."],
   },
+  // 2026 TRACKS (old)
+  //
+  // 'Overkill': {
+  //   Description:
+  //   'Obviously, we live in an imperfect world. For this track, identify a relevant problem in the world, and implement a solution which would be considered complex, or unnecessary convoluted. Alternatively, find and solve a niche problem only relevant to your group’s lives, and show how more people should address your topic. Have fun with this track, and of course, be creative!',
+  //   Guidelines: [
+  //   "Projects should address some clearly articulated problem.",
+  //   "Arguably, the most important criterion for this track is the effectiveness of the solution for the chosen problem.",
+  //   "Defintely, especially for this track, be creative! Evaluate all aspects of the problem, and identify a specific angle of attack for the solution.",
+  //   ],
+  // },
+  // 'EdTech': {
+  //   Description:
+  //   'Learning is a central part of everyday life, yet many aspects of it remain inefficient, inconsistent, or inaccessible. Identify a gap in how people learn, teach, or manage knowledge, and design a solution that improves the experience at either an individual or organizational level.',
+  //   Guidelines: [
+  //   "Projects should focus on fostering education.",
+  //   "Simplicity, impact, and actual real-world implementation use is key. Solutions that explore impactful approaches within education for an individual or classroom setting will receive higher scores.",
+  //   "Addressing non-existent education problems or niche educational issues will not score well..",
+  //   ],
+  // },
+  // 'Digital Media & Creativity': {
+  //   Description:
+  //   'In today\'s world, tools are all the hype, especially with the advent of Generative AI. In this track, create tools to enhance experiences for creators in arts, music, design, or digital media. There is lots of room for creativity, for example: design a tool to give artists inspiration or build a platform to showcase art.',
+  //   Guidelines: [
+  //   "Projects should focus on improving digital media, specifically art creation.",
+  //   "Innovation is key. Judges will give higher scores to solutions that build off uncommon approaches, unique APIs, or novel applications rather than repackaging existing tools and strategies.",
+  //   "Consider user experience and established talent and skills—effective creative tools should be applicable, effective, and easy to use.",
+  //   ],
+  // },
+  // 'Low/No Code': {
+  //   Description:
+  //     'Not every impactful solution requires extensive coding. For this track, create software-based projects using low-code or no-code platforms. Whether automating workflows, building interactive applications, or streamlining a complex process, projects in this track should showcase the power of creative problem-solving using minimal coding.',
+  //   Guidelines: [
+  //     "Solutions must be built primarily using low-code or no-code tools such as app builders, workflow automation tools, or API integrations.",
+  //     "Design mockups in Figma are allowed, but they should represent a clear MVP with a defined user flow.",
+  //     "You must use a low-code or no-code platform (e.g., Bubble, Webflow, Make, Google AppSheet).",
+  //     "Projects should be user-friendly and demonstrate the effectiveness of low/no-code development.",
+  //     "Open to all experience levels!",
+  //   ],
+  // },
+  //
   // 2025 TRACKS (old)
   //
   // 'Health/Wellbeing': {
@@ -68,8 +87,8 @@ const TrackList = {
 };
 
 // Define the countdown start and event end times.
-const countdownStartTime = new Date('2026-03-28T00:00:00-07:00');
-const eventEndTime = new Date('2026-03-28T18:00:00-07:00');
+const countdownStartTime = new Date('2027-03-06T00:00:00-08:00');
+const eventEndTime = new Date('2027-03-06T17:30:00-08:00');
 
 // Helper function to compute the current countdown state.
 function getInitialCountdown() {
@@ -223,9 +242,9 @@ export default function Home() {
             </svg> Hello there!
           </h2>
           <p>
-            Welcome to Viking Hacks 2026! In this competition, you'll have the chance
+            Welcome to Viking Hacks 2027! In this competition, you'll have the chance
             to innovate, create, and collaborate with peers to solve real-world challenges.
-            Choose from various that cater to different interests and expertise levels.
+            Choose from various tracks that cater to different interests and expertise levels.
           </p>
         </div>
       ),
@@ -240,7 +259,7 @@ export default function Home() {
             </svg> Hackathon Tracks
           </h2>
           <p>
-            Viking Hacks 2026 will have 4 tracks participants can choose from. Your project must be directly related to the topic and guidelines of your track.
+            Tracks for Viking Hacks 2027 will be announced soon. Your project must be directly related to the topic and guidelines of your track.
           </p>
           <div className="mt-4 flex flex-col gap-2">
             {Object.entries(TrackList).map(([TrackName, { Description, Guidelines }]) => {
@@ -309,20 +328,8 @@ export default function Home() {
               }} />
             </h3>
             <p>
-              We are providing <strong>3 OpenAI API keys</strong> for participants to use.
+              API keys for participants will be shared at the event.
             </p>
-            <div className="mt-2 flex flex-col gap-2">
-              {[
-                "sk-proj-CpHq71QdwG3AhkIKwM6J6x_j6Fk9t4pc5VS2_w3rAPCO0HchJufkUrTGRNFQiiiDAqCvOjbXVsT3B" + "lbkFJ_Y5A37A6rA3uK8ihZAPFMIUD_aPB7LTaQnFLDFCom_yR7F_xIAw4kxA8q7etauFklX9mOcjJsA",
-                "sk-proj-VlENS7-dvkDZbPH9J_K9-nq9ezfEoNee_eQJqkndJUQ25Fe_MHpsaYDqavN9rSs0cx8oEHBkD4T3B" + "lbkFJ0P_Vazy3gtbJZufnZhSn56JKxsSuTyqvlMU4zxmccN528IiTLI9ZXM-jSzEKB6HkvJp7IlVD4A",
-                "sk-proj-HY7mLfUwsSaUFDRYlza9-M5U9aXPzi2ypZPEjHDSLyEonnfEa4FL7oE08aUgZmS9h8RVoadrGnT3B" + "lbkFJvyyUvjN9iu6d4bTSBcy8eV30tYbDSzgQRNAJTO3oQIEj_K-8719bBKl1QsNqgwG2a3tH11bFoA",
-              ].map((key, i) => (
-                <div key={i} className="border p-3">
-                  <p className="text-xs font-mono text-gray-400 mb-1">Key {i + 1}</p>
-                  <p className="break-all text-sm font-mono text-pink-500">{key}</p>
-                </div>
-              ))}
-            </div>
           </div>
           <p className="mt-1 font-medium tracking-tight text-red-600">
             If you face any issues with the API key, reach out to an organizer immediately.
@@ -426,14 +433,9 @@ if __name__ == "__main__":
             </svg> Project Submission Guidelines
           </h2>
           <p className="mb-4">Submit your project on Devpost before the deadline.</p>
-          <a
-            href="https://vikinghacks-2026.devpost.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-[#003E54] text-white font-mono font-semibold px-6 py-3 hover:bg-[#00527A] transition-colors"
-          >
-            Join on Devpost →
-          </a>
+          <span className="inline-block bg-gray-200 text-gray-500 font-mono font-semibold px-6 py-3">
+            Devpost link coming soon
+          </span>
         </div>
       ),
     },
@@ -452,9 +454,7 @@ if __name__ == "__main__":
                   <p className="bg-[#0057FF] text-white px-2 py-[0.1rem] font-light">
                     Grand Prize
                   </p>
-                  <p className="text-lg font-bold">
-                    Sony WH1000XM5 Headphones
-                  </p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="flex flex-col gap-2">
@@ -462,75 +462,71 @@ if __name__ == "__main__":
                   <p className="bg-orange-400 px-2 py-[0.1rem] font-light">
                     Runner Up
                   </p>
-                  <p className="text-lg font-bold">Bambu Lab A1 Mini 3D Printer</p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="">
                 <h1 className="flex gap-2 font-mono items-center">
                   <p className="bg-black px-2 py-[0.1rem] text-white font-light">
-                    Overkill 1st Place
+                    Track 1 1st Place
                   </p>
-                  <p className="text-lg font-bold">Amazon Echo</p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="">
                 <h1 className="flex gap-2 font-mono items-center">
                   <p className="bg-black px-2 py-[0.1rem] text-white font-light">
-                    Overkill 2nd Place
+                    Track 1 2nd Place
                   </p>
-                  <p className="text-lg font-bold">Govee RGBIC LED Strip Lights</p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="">
                 <h1 className="flex gap-2 font-mono items-center">
                   <p className="bg-black px-2 py-[0.1rem] text-white font-light">
-                    EdTech 1st Place
+                    Track 2 1st Place
                   </p>
-                  <p className="text-lg font-bold">Remote Control Drone</p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="">
                 <h1 className="flex gap-2 font-mono items-center">
                   <p className="bg-black px-2 py-[0.1rem] text-white font-light">
-                    EdTech 2nd Place
+                    Track 2 2nd Place
                   </p>
-                  <p className="text-lg font-bold">Logitech Mouse</p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="">
                 <h1 className="flex gap-2 font-mono items-center">
                   <p className="bg-black px-2 py-[0.1rem] text-white font-light">
-                    Digital Media &amp; Creativity 1st Place
+                    Track 3 1st Place
                   </p>
-                  <p className="text-lg font-bold">Apple Airtag</p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="">
                 <h1 className="flex gap-2 font-mono items-center">
                   <p className="bg-black px-2 py-[0.1rem] text-white font-light">
-                    Digital Media &amp; Creativity 2nd Place
+                    Track 3 2nd Place
                   </p>
-                  <p className="text-lg font-bold">
-                    Bluetooth Speaker
-                  </p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="">
                 <h1 className="flex gap-2 font-mono items-center">
                   <p className="bg-black px-2 py-[0.1rem] text-white font-light">
-                    Low/No Code 1st Place
+                    Track 4 1st Place
                   </p>
-                  <p className="text-lg font-bold">Anchor Wireless Charger</p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
               <li className="">
                 <h1 className="flex gap-2 font-mono items-center">
                   <p className="bg-black px-2 py-[0.1rem] text-white font-light">
-                    Low/No Code 2nd Place
+                    Track 4 2nd Place
                   </p>
-                  <p className="text-lg font-bold">
-                    Merch + LMNT + Tote Bags
-                  </p>
+                  <p className="text-lg font-bold">TBA</p>
                 </h1>
               </li>
             </ul>

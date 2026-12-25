@@ -4,9 +4,7 @@ import React, { useState } from 'react';
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
 import { AiFillMail } from 'react-icons/ai';
-
-const AIRTABLE_URL =
-  "https://airtable.com/embed/appGZCdm9bgeeAuH2/pagZAfSnwtzoHxkuo/form";
+import { REGISTRATION_URL } from "../../utils/registration";
 
 export default function RegisterPage() {
   const [isLoading, setIsLoading] = useState(true);
@@ -17,7 +15,7 @@ export default function RegisterPage() {
 
       <main className="flex flex-col items-center justify-center text-center px-4 sm:mt-20 mt-20">
         <h1 className="mx-auto max-w-4xl font-display text-5xl font-bold tracking-normal text-black sm:text-7xl">
-          Viking Hacks 2026 Registration
+          Viking Hacks 2027 Registration
         </h1>
 
         <h2 className="flex flex-col sm:flex-row justify-center gap-[0.2rem] pb-6 mx-auto mt-2 max-w-xl text-lg text-neutral-700 leading-7">
@@ -34,7 +32,7 @@ export default function RegisterPage() {
 
         <div className="mb-6">
           <a
-            href={AIRTABLE_URL}
+            href={REGISTRATION_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors"
@@ -54,7 +52,7 @@ export default function RegisterPage() {
 
         <iframe
           className="airtable-embed bg-transparent w-full"
-          src={AIRTABLE_URL}
+          src={REGISTRATION_URL}
           style={{ height: 2200 }}  // set a safe fixed height
           frameBorder="0"
           onLoad={() => setIsLoading(false)}

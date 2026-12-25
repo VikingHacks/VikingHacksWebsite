@@ -6,10 +6,11 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import FAQ from "../components/FAQ";
 import Sponsors from "../components/Sponsors"; 
-import Winners from "../components/Winners";
+// import Winners from "../components/Winners";
 // import ScheduleItem from "../components/ScheduleItem";
 import { Balancer } from "react-wrap-balancer";
 import DottedLine from "../components/DottedLine";
+import { REGISTRATION_URL } from "../utils/registration";
 
 function ArrowIcon() {
   return (
@@ -20,7 +21,7 @@ function ArrowIcon() {
 const ScheduleList = {
   'Check-in Opens': {
     Description: 'Participants arrive and check-in begins.',
-    Time: '7:30am',
+    Time: '8:00am',
   },
   'Check-in Closes': {
     Description: 'Official start, event kickoff.',
@@ -44,145 +45,165 @@ const ScheduleList = {
   },
   'Project Submissions Due': {
     Description: 'All projects must be submitted. Judges review submitted projects.',
-    Time: '6:00pm',
+    Time: '5:30pm',
   },
   'Dinner Service Starts': {
     Description: 'Participants grab dinner while waiting.',
-    Time: '6:00pm',
+    Time: '5:30pm',
   },
   'Judging Starts': {
     Description: 'Judges begin evaluations of all projects.',
-    Time: '6:30pm',
+    Time: '6:00pm',
   },
   'Judging Ends': {
     Description: 'Final project evaluations complete.',
-    Time: '8:00pm',
+    Time: '7:15pm',
   },
   'Closing Ceremony': {
     Description: 'Winners announced, wrap-up, and reflections.',
-    Time: '8:30pm',
+    Time: '7:30pm',
   },
 };
 
 const leadOrganizers = [
-  "Max Zhang",
-  "Akshun Chinara",
-  "Poorv Patil",
-  "Angela Ye",
-  "Medha Srungarapu",
-  "Nidhi Riju",
+  "Leads coming soon",
 ];
+
+// 2026
+// const leadOrganizers = [
+//   "Max Zhang",
+//   "Akshun Chinara",
+//   "Poorv Patil",
+//   "Angela Ye",
+//   "Medha Srungarapu",
+//   "Nidhi Riju",
+// ];
 
 const allOrganizers = [
-  "Aarav Agarwal",
-  "Achyut Haresh",
-  "Ahan Mourya",
-  "Akshun Chinara",
-  "Angela Ye",
-  "Divij Pathak",
-  "Eric Shen",
-  "Max Zhang",
-  "Medha Srungarapu",
-  "Neev Shah",
-  "Nidhi Riju",
-  "Nishtha Desai",
-  "Poorv Patil",
-  "Ridhiman Patwari",
-  "Samaya Shukla",
-  "Samhita Murthy",
-  "Shrivaas Thimma Udayakumar",
+  "Team coming soon",
 ];
 
-const JudgesList = [
-  {
-    name: "Atharv Deshmukh",
-    role: "Software Engineer, UIUC",
-    company: "Casca",
-    image: "/judges/Atharv.jpg", 
-    linkedin: "https://www.linkedin.com/in/atharv-deshmukh/", // Add URL here
-  },
-  {
-    name: "Mithil Patil",
-    role: "Software Engineer, GT",
-    company: "Casca",
-    image: "/judges/Mithil.jpg",
-    linkedin: "https://www.linkedin.com/in/mithil-patil/",
-  },
-  {
-    name: "Jimmy Wei",
-    role: "YC Startup",
-    company: "IncidentFox AI",
-    image: "/judges/jimmy.jpg",
-    linkedin: "https://www.linkedin.com/in/chiehmin-wei/",
-  },
-  {
-    name: "Long Yi",
-    role: "YC Startup",
-    company: "IncidentFox AI",
-    image: "/judges/longyi.jpg",
-    linkedin: "https://www.linkedin.com/in/long-yi-b221b2183/",
-  },
-  {
-    name: "Vignesh Ravichandran",
-    role: "AI Startup",
-    company: "MyClone AI",
-    image: "/judges/vignesh.jpg",
-    linkedin: "https://www.linkedin.com/in/vigneshravichandran28/",
-  },
-  {
-    name: "Divyank Shah",
-    role: "Software Engineer",
-    company: "Apple",
-    image: "/judges/divij.jpeg",
-    linkedin: "https://www.linkedin.com/in/divyank-shah/",
-  },
-  {
-    name: "Harsha Sanjeeva",
-    role: "Senior Engineer",
-    company: "Cisco",
-    image: "/judges/Harsha.jpeg",
-    linkedin: "https://www.linkedin.com/in/harshasanjeeva/",
-  },
-  {
-    name: "Nilesh Matai",
-    role: "Software Engineer",
-    company: "Retell AI",
-    image: "/judges/nilesh.jpeg",
-    linkedin: "https://www.linkedin.com/in/nileshmatai/",
-  },
-  {
-    name: "Prabir Vora",
-    role: "Technical Chief of Staff",
-    company: "Retell AI",
-    image: "/judges/prabir.jpeg",
-    linkedin: "https://www.linkedin.com/in/prabir-vora/",
-  },
-  {
-    name: "Sangha Park",
-    role: "YC Startup",
-    company: "Light Anchor",
-    image: "/judges/sangha-park.jpeg",
-    linkedin: "https://www.linkedin.com/in/sanghaha/",
-  },
-  {
-    name: "Chase Kim",
-    role: "YC Startup",
-    company: "Light Anchor",
-    image: "/judges/chase-kim.jpeg",
-    linkedin: "https://www.linkedin.com/in/chasingjohnn/",
-  },
-  {
-    name: "Anna Mouland",
-    role: "Startup Founder",
-    company: "Bequest Finance",
-    image: "/judges/anna-mouland.jpeg",
-    linkedin: "https://www.linkedin.com/in/annam44/",
-  },
-];
+// 2026
+// const allOrganizers = [
+//   "Aarav Agarwal",
+//   "Achyut Haresh",
+//   "Ahan Mourya",
+//   "Akshun Chinara",
+//   "Angela Ye",
+//   "Divij Pathak",
+//   "Eric Shen",
+//   "Max Zhang",
+//   "Medha Srungarapu",
+//   "Neev Shah",
+//   "Nidhi Riju",
+//   "Nishtha Desai",
+//   "Poorv Patil",
+//   "Ridhiman Patwari",
+//   "Samaya Shukla",
+//   "Samhita Murthy",
+//   "Shrivaas Thimma Udayakumar",
+// ];
+
+const JudgesList: { name: string; role: string; company: string; image?: string; linkedin?: string; }[] = Array.from({ length: 5 }, () => ({
+  name: "Coming soon",
+  role: "Judge",
+  company: "TBA",
+}));
+
+// 2026
+// const JudgesList = [
+//   {
+//     name: "Atharv Deshmukh",
+//     role: "Software Engineer, UIUC",
+//     company: "Casca",
+//     image: "/judges/Atharv.jpg",
+//     linkedin: "https://www.linkedin.com/in/atharv-deshmukh/", // Add URL here
+//   },
+//   {
+//     name: "Mithil Patil",
+//     role: "Software Engineer, GT",
+//     company: "Casca",
+//     image: "/judges/Mithil.jpg",
+//     linkedin: "https://www.linkedin.com/in/mithil-patil/",
+//   },
+//   {
+//     name: "Jimmy Wei",
+//     role: "YC Startup",
+//     company: "IncidentFox AI",
+//     image: "/judges/jimmy.jpg",
+//     linkedin: "https://www.linkedin.com/in/chiehmin-wei/",
+//   },
+//   {
+//     name: "Long Yi",
+//     role: "YC Startup",
+//     company: "IncidentFox AI",
+//     image: "/judges/longyi.jpg",
+//     linkedin: "https://www.linkedin.com/in/long-yi-b221b2183/",
+//   },
+//   {
+//     name: "Vignesh Ravichandran",
+//     role: "AI Startup",
+//     company: "MyClone AI",
+//     image: "/judges/vignesh.jpg",
+//     linkedin: "https://www.linkedin.com/in/vigneshravichandran28/",
+//   },
+//   {
+//     name: "Divyank Shah",
+//     role: "Software Engineer",
+//     company: "Apple",
+//     image: "/judges/divij.jpeg",
+//     linkedin: "https://www.linkedin.com/in/divyank-shah/",
+//   },
+//   {
+//     name: "Harsha Sanjeeva",
+//     role: "Senior Engineer",
+//     company: "Cisco",
+//     image: "/judges/Harsha.jpeg",
+//     linkedin: "https://www.linkedin.com/in/harshasanjeeva/",
+//   },
+//   {
+//     name: "Nilesh Matai",
+//     role: "Software Engineer",
+//     company: "Retell AI",
+//     image: "/judges/nilesh.jpeg",
+//     linkedin: "https://www.linkedin.com/in/nileshmatai/",
+//   },
+//   {
+//     name: "Prabir Vora",
+//     role: "Technical Chief of Staff",
+//     company: "Retell AI",
+//     image: "/judges/prabir.jpeg",
+//     linkedin: "https://www.linkedin.com/in/prabir-vora/",
+//   },
+//   {
+//     name: "Sangha Park",
+//     role: "YC Startup",
+//     company: "Light Anchor",
+//     image: "/judges/sangha-park.jpeg",
+//     linkedin: "https://www.linkedin.com/in/sanghaha/",
+//   },
+//   {
+//     name: "Chase Kim",
+//     role: "YC Startup",
+//     company: "Light Anchor",
+//     image: "/judges/chase-kim.jpeg",
+//     linkedin: "https://www.linkedin.com/in/chasingjohnn/",
+//   },
+//   {
+//     name: "Anna Mouland",
+//     role: "Startup Founder",
+//     company: "Bequest Finance",
+//     image: "/judges/anna-mouland.jpeg",
+//     linkedin: "https://www.linkedin.com/in/annam44/",
+//   },
+// ];
 
 const FAQList = {
   'What is Viking Hacks?': {
     answer: "Viking Hacks is Irvington High School's very own hackathon, designed to bring together students with a passion for technology and innovation."
+  },
+  'When and where is Viking Hacks 2027?': {
+    answer: "Viking Hacks 2027 is on Saturday, March 6th, 2027 at Irvington High School in Fremont, CA."
   },
   'Who can participate in Viking Hacks?': {
     answer: "The hackathon is open to all high school students who are interested in creating, learning, and exploring the world of technology."
@@ -198,146 +219,165 @@ const FAQList = {
   }
 }
 
-const partners: { name: string; logo: string; link: string; }[] = [
-  // ... existing partners
-  {
-    name: "Cracked",
-    logo: "/sponsors/logos/CRACKED_F.png",
-    link: "https://crackd.it/"
-  },
+const partners: { name: string; logo?: string; link?: string; }[] = [
+  { name: "Coming soon" },
 ];
 
-const diamond: { name: string; logo: string; link: string; }[] = [
-  {
-    name: "Retell AI",
-    logo: "/sponsors/logos/RETELL_F.png",
-    link: "https://www.retellai.com/"
-  },
-  {
-    name: "SFBU",
-    logo: "/sponsors/logos/SFBU_F.png",
-    link: "https://www.sfbu.edu/"
-  },
-  {
-    name: "NordVPN",
-    logo: "/sponsors/logos/NORDVPN_F.png",
-    link: "https://nordvpn.com/"
-  }
+// 2026
+// const partners: { name: string; logo: string; link: string; }[] = [
+//   // ... existing partners
+//   {
+//     name: "Cracked",
+//     logo: "/sponsors/logos/CRACKED_F.png",
+//     link: "https://crackd.it/"
+//   },
+// ];
+
+const diamond: { name: string; logo?: string; link?: string; }[] = [
+  { name: "Coming soon" },
 ];
 
-const gold: { name: string; logo: string; link: string; }[] = [
-  { 
-    name: "Berbawy Makers", 
-    logo: "/sponsors/logos/BERBAWY_F.png", 
-    link: "https://berbawymakers.com/"
-  },
-  { 
-    name: "MyClone", 
-    logo: "/sponsors/logos/MYCLONE_F.png", 
-    link: "https://www.myclone.is/"
-  },
-  { 
-    name: "Replit", 
-    logo: "/sponsors/logos/REPLIT_F.png", 
-    link: "https://replit.com/"
-  },
-  { 
-    name: "Algoverse", 
-    logo: "/sponsors/logos/ALGO_F.png", 
-    link: "https://algoverseairesearch.org/"
-  },
+// 2026
+// const diamond: { name: string; logo: string; link: string; }[] = [
+//   {
+//     name: "Retell AI",
+//     logo: "/sponsors/logos/RETELL_F.png",
+//     link: "https://www.retellai.com/"
+//   },
+//   {
+//     name: "SFBU",
+//     logo: "/sponsors/logos/SFBU_F.png",
+//     link: "https://www.sfbu.edu/"
+//   },
+//   {
+//     name: "NordVPN",
+//     logo: "/sponsors/logos/NORDVPN_F.png",
+//     link: "https://nordvpn.com/"
+//   }
+// ];
+
+const gold: { name: string; logo?: string; link?: string; }[] = [
+  { name: "Coming soon" },
 ];
 
-const supporters: { name: string; logo: string; link: string; }[] = [
-  
-  { 
-    name: "AoPS", 
-    logo: "/sponsors/logos/AOPS_F.png", 
-    link: "https://artofproblemsolving.com/"
-  },
-  {
-    name: "xyz",
-    logo: "/sponsors/logos/XYZ_F.png",
-    link: "https://gen.xyz/"
-  },
-  {
-    name: "Incogni",
-    logo: "/sponsors/logos/INCOG_F.png",
-    link: "https://incogni.com/"
-  },
-  {
-    name: "Nexos AI",
-    logo: "/sponsors/logos/NEXOS_F.png",
-    link: "https://nexos.ai/"
-  },
-  {
-    name: "Saily",
-    logo: "/sponsors/logos/SAILY_F.png",
-    link: "https://saily.com/"
-  }
+// 2026
+// const gold: { name: string; logo: string; link: string; }[] = [
+//   {
+//     name: "Berbawy Makers",
+//     logo: "/sponsors/logos/BERBAWY_F.png",
+//     link: "https://berbawymakers.com/"
+//   },
+//   {
+//     name: "MyClone",
+//     logo: "/sponsors/logos/MYCLONE_F.png",
+//     link: "https://www.myclone.is/"
+//   },
+//   {
+//     name: "Replit",
+//     logo: "/sponsors/logos/REPLIT_F.png",
+//     link: "https://replit.com/"
+//   },
+//   {
+//     name: "Algoverse",
+//     logo: "/sponsors/logos/ALGO_F.png",
+//     link: "https://algoverseairesearch.org/"
+//   },
+// ];
+
+const supporters: { name: string; logo?: string; link?: string; }[] = [
+  { name: "Coming soon" },
 ];
 
-const EdTech = [
-  {
-    name: "Lucida",
-    people: "Aadi Tiwari, Yuveer Sachdev",
-    place: "1st",
-  },
-  {
-    name: "Tailrd",
-    people: "Vihaan Parikh, Vikram Atmuri",
-    place: "2nd",
-  },
-];
-const DigMediaAndCreativity = [
-  {
-    name: "BitMuseum",
-    people: "Anish Yerrakonda, Kishan Paschapur, Yuki Tanaka",
-    place: "1st",
-  },
-  {
-    name: "Flipus",
-    people: "Stanley Ho, Nico Zametto",
-    place: "2nd",
-  },
-];
-const Overkill = [
-  {
-    name: "Memguard",
-    people: "Sahil Ganapa, Avneh Bhatia, Prashast Bhatia, Bingyuan Wen",
-    place: "1st",
-  },
-  {
-    name: "YellowLite",
-    people: "Prayag Nambiar, Vivaan Srivastava",
-    place: "2nd",
-  },
-];
-const LowNoCode = [
-  {
-    name: "Heirloom",
-    people: "Manish Parthasarathi, Karthik Tummala, Sanjay Vellore",
-    place: "1st",
-  },
-  {
-    name: "StudyGrid",
-    people: "Olivia Hung, Amrita Elanchezhian",
-    place: "2nd",
-  },
-];
-const GrandWinner = [
-  {
-    name: "turnittouch",
-    people: "Prasham Yadothare, Eshaan Savanur, Yashmit Sunkara, Riddhish Saravanan, Rohan Devnani",
-    place: "1st",
-  },
-  {
-    name: "Qriptix",
-    people: "Aarush Sharma, Pretham Raghav Balaji, Vivek Chandrapati",
-    place: "2nd",
-  },
-];
+// 2026
+// const supporters: { name: string; logo: string; link: string; }[] = [
+//
+//   {
+//     name: "AoPS",
+//     logo: "/sponsors/logos/AOPS_F.png",
+//     link: "https://artofproblemsolving.com/"
+//   },
+//   {
+//     name: "xyz",
+//     logo: "/sponsors/logos/XYZ_F.png",
+//     link: "https://gen.xyz/"
+//   },
+//   {
+//     name: "Incogni",
+//     logo: "/sponsors/logos/INCOG_F.png",
+//     link: "https://incogni.com/"
+//   },
+//   {
+//     name: "Nexos AI",
+//     logo: "/sponsors/logos/NEXOS_F.png",
+//     link: "https://nexos.ai/"
+//   },
+//   {
+//     name: "Saily",
+//     logo: "/sponsors/logos/SAILY_F.png",
+//     link: "https://saily.com/"
+//   }
+// ];
 
+// const EdTech = [
+//   {
+//     name: "Lucida",
+//     people: "Aadi Tiwari, Yuveer Sachdev",
+//     place: "1st",
+//   },
+//   {
+//     name: "Tailrd",
+//     people: "Vihaan Parikh, Vikram Atmuri",
+//     place: "2nd",
+//   },
+// ];
+// const DigMediaAndCreativity = [
+//   {
+//     name: "BitMuseum",
+//     people: "Anish Yerrakonda, Kishan Paschapur, Yuki Tanaka",
+//     place: "1st",
+//   },
+//   {
+//     name: "Flipus",
+//     people: "Stanley Ho, Nico Zametto",
+//     place: "2nd",
+//   },
+// ];
+// const Overkill = [
+//   {
+//     name: "Memguard",
+//     people: "Sahil Ganapa, Avneh Bhatia, Prashast Bhatia, Bingyuan Wen",
+//     place: "1st",
+//   },
+//   {
+//     name: "YellowLite",
+//     people: "Prayag Nambiar, Vivaan Srivastava",
+//     place: "2nd",
+//   },
+// ];
+// const LowNoCode = [
+//   {
+//     name: "Heirloom",
+//     people: "Manish Parthasarathi, Karthik Tummala, Sanjay Vellore",
+//     place: "1st",
+//   },
+//   {
+//     name: "StudyGrid",
+//     people: "Olivia Hung, Amrita Elanchezhian",
+//     place: "2nd",
+//   },
+// ];
+// const GrandWinner = [
+//   {
+//     name: "turnittouch",
+//     people: "Prasham Yadothare, Eshaan Savanur, Yashmit Sunkara, Riddhish Saravanan, Rohan Devnani",
+//     place: "1st",
+//   },
+//   {
+//     name: "Qriptix",
+//     people: "Aarush Sharma, Pretham Raghav Balaji, Vivek Chandrapati",
+//     place: "2nd",
+//   },
+// ];
 
 export default function HomePage() {
   return (
@@ -361,10 +401,10 @@ export default function HomePage() {
           <div className="flex flex-col lg:flex-row my-20 justify-between lg:items-center">
             <div className="flex flex-col text-black">
               <h1 className="tracking-[-0.07em] font-medium text-[9vw] sm:text-[8vw] lg:text-[5.5vw] leading-[1.1]">Viking Hacks is here.</h1>
-              <text className="font-mono text-[4vw] sm:text-[2.5vw] lg:text-[1.5vw] uppercase">March 28th - Fremont, CA.</text>
+              <text className="font-mono text-[4vw] sm:text-[2.5vw] lg:text-[1.5vw] uppercase">March 6th, 2027 - Fremont, CA.</text>
             </div>
             <a
-              href="https://airtable.com/embed/appGZCdm9bgeeAuH2/pagZAfSnwtzoHxkuo/form"
+              href={REGISTRATION_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="
@@ -415,7 +455,7 @@ export default function HomePage() {
                     </span>
                   </div>
                 </span>
-                and innovators at Viking Hacks 2026 for a day of learning, creativity, and collaboration as we
+                and innovators at Viking Hacks 2027 for a day of learning, creativity, and collaboration as we
                 <span className="relative inline-block border-[1px] border-primaryColor ml-2 md:ml-0 mr-1 px-2 py-1 leading-[1.2]">
                   build solutions
                   {/* Blue underline decoration */}
@@ -447,11 +487,10 @@ export default function HomePage() {
           </div>
 
           {/* Winners Section */}
-          <section className="text-black py-20 w-full">
+          {/* <section className="text-black py-20 w-full">
             <span className="text-[10vw] md:text-[4vw] font-medium leading-none tracking-tighter">Winners</span>
-            {/* <Winners partners={EdTech} diamond={DigMediaAndCreativity} gold={LowNoCode} supporters={GrandWinner} SFBUAward={Overkill} /> */}
             <Winners grand={GrandWinner} edtech={EdTech} digmedcre={DigMediaAndCreativity} overkill={Overkill} lowno={LowNoCode} />
-          </section>
+          </section> */}
 
           {/* FAQ Section */}
           <div className="flex flex-col md:flex-row my-20 md:mt-10 w-full">
@@ -521,12 +560,16 @@ export default function HomePage() {
               {JudgesList.map((judge, index) => (
                 <div key={index} className="flex flex-col group">
                   <div className="relative w-full aspect-[4/5] bg-gray-100 mb-3 overflow-hidden border border-black">
-                    <Image 
-                      src={judge.image} 
-                      alt={judge.name}
-                      fill
-                      className="object-cover group-hover:grayscale-0 transition-all duration-500 ease-in-out"
-                    />
+                    {judge.image ? (
+                      <Image 
+                        src={judge.image} 
+                        alt={judge.name}
+                        fill
+                        className="object-cover group-hover:grayscale-0 transition-all duration-500 ease-in-out"
+                      />
+                    ) : (
+                      <div className="absolute inset-0 flex items-center justify-center font-mono text-4xl text-neutral-400">?</div>
+                    )}
                   </div>
                   <div className="flex flex-col">
                     <h3 className="text-lg md:text-xl font-medium tracking-tight leading-none">{judge.name}</h3>
