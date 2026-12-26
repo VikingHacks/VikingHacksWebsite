@@ -66,7 +66,14 @@ const ScheduleList = {
 };
 
 const leadOrganizers = [
-  "Leads coming soon",
+  "Max Zhang",
+  "Akshun Chinara",
+  "Shrivaas Thimma Udayakumar",
+  "Eric Shen",
+  "Neev Shah",
+  "Nishtha Desai",
+  "Divij Pathak",
+  "Ahan Mourya",
 ];
 
 // 2026
@@ -80,7 +87,12 @@ const leadOrganizers = [
 // ];
 
 const allOrganizers = [
-  "Team coming soon",
+  "Aarav Gulrajani",
+  "Adya Shankar",
+  "Neerav Huilgol",
+  "Sahil Chopra",
+  "Vedang Mantha",
+  "Vivaan Srivastava",
 ];
 
 // 2026
@@ -219,9 +231,7 @@ const FAQList = {
   }
 }
 
-const partners: { name: string; logo?: string; link?: string; }[] = [
-  { name: "Coming soon" },
-];
+const partners: { name: string; logo?: string; link?: string; }[] = [];
 
 // 2026
 // const partners: { name: string; logo: string; link: string; }[] = [
@@ -233,9 +243,7 @@ const partners: { name: string; logo?: string; link?: string; }[] = [
 //   },
 // ];
 
-const diamond: { name: string; logo?: string; link?: string; }[] = [
-  { name: "Coming soon" },
-];
+const diamond: { name: string; logo?: string; link?: string; }[] = [];
 
 // 2026
 // const diamond: { name: string; logo: string; link: string; }[] = [
@@ -256,9 +264,7 @@ const diamond: { name: string; logo?: string; link?: string; }[] = [
 //   }
 // ];
 
-const gold: { name: string; logo?: string; link?: string; }[] = [
-  { name: "Coming soon" },
-];
+const gold: { name: string; logo?: string; link?: string; }[] = [];
 
 // 2026
 // const gold: { name: string; logo: string; link: string; }[] = [
@@ -284,9 +290,7 @@ const gold: { name: string; logo?: string; link?: string; }[] = [
 //   },
 // ];
 
-const supporters: { name: string; logo?: string; link?: string; }[] = [
-  { name: "Coming soon" },
-];
+const supporters: { name: string; logo?: string; link?: string; }[] = [];
 
 // 2026
 // const supporters: { name: string; logo: string; link: string; }[] = [
@@ -555,6 +559,13 @@ export default function HomePage() {
            <section className="text-black py-10 w-full">
             <span className="text-[10vw] md:text-[4vw] font-medium leading-none tracking-tighter">Judges</span>
             <hr className="mt-4 border-t border-dashed border-blue-300" />
+            <p className="mt-6 text-lg tracking-tight">
+              Interested in judging? Reach out to{" "}
+              <a href="mailto:hello@vikinghacks.com" className="text-primaryColor hover:underline underline-offset-4">
+                hello@vikinghacks.com
+              </a>{" "}
+              for judging opportunities.
+            </p>
             
             <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-x-6 gap-y-10 mt-10">
               {JudgesList.map((judge, index) => (
